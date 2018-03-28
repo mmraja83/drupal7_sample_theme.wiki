@@ -6,6 +6,6 @@ Logic: It will check the User table for the row count. If the row count is Odd, 
 
 Output view for this module: 
 
-
+![Module view output image](https://raw.githubusercontent.com/mmraja83/drupal7_sample_theme/master/my_user/module_view_output.PNG)
 
 
